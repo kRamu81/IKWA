@@ -48,3 +48,7 @@ Provide clear contact information, campus address, and help email so students kn
 The landing page should help a new student understand the portal within 10 seconds, find important services easily, and know whom to contact when they need help.
 
 **Note:** This is only the design concept for approval. HTML/CSS development will begin after Sir approves the idea.
+
+
+<img width="825" height="509" alt="image" src="https://github.com/user-attachments/assets/df986c4e-9047-4d8e-b71c-6d7ed01fc62d" />
+
